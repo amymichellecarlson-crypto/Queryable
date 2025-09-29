@@ -1,0 +1,373 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="DataSet1" targetNamespace="http://tempuri.org/DataSet1.xsd" xmlns:mstns="http://tempuri.org/DataSet1.xsd" xmlns="http://tempuri.org/DataSet1.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections>
+          <Connection AppSettingsObjectName="Settings" AppSettingsPropertyName="ConnectionString" ConnectionStringObject="" IsAppSettingsProperty="true" Modifier="Assembly" Name="ConnectionString (Settings)" PropertyReference="ApplicationSettings.Queryable.Properties.Settings.GlobalReference.Default.ConnectionString" Provider="System.Data.Odbc" />
+        </Connections>
+        <Tables>
+          <TableAdapter BaseClass="System.ComponentModel.Component" DataAccessorModifier="AutoLayout, AnsiClass, Class, Public" DataAccessorName="SSOT_Drug_List_TableTableAdapter" GeneratorDataComponentClassName="SSOT_Drug_List_TableTableAdapter" Name="SSOT_Drug_List_Table" UserDataComponentName="SSOT_Drug_List_TableTableAdapter">
+            <MainSource>
+              <DbSource ConnectionRef="ConnectionString (Settings)" DbObjectType="Unknown" FillMethodModifier="Public" FillMethodName="Fill" GenerateMethods="Both" GenerateShortCommands="false" GeneratorGetMethodName="GetData" GeneratorSourceName="Fill" GetMethodModifier="Public" GetMethodName="GetData" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="false" UserGetMethodName="GetData" UserSourceName="Fill">
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="true">
+                    <CommandText>SELECT DISTINCT 
+                         Gpi, NDC, Gpi_Generic_Name, Product_Name, Dosage_Form_Code, Strength_Unit_Of_Measure_Code, Metric_Strength_Number, Route_of_Administration_Code, Product_Inactive_Date, Package_Size_Number, 
+                         Package_Size_Unit_Of_Measure_Code, Package_Description, Package_Quantity, Total_Package_Quantity, Rx_Otc_Indicator_Code, Therapeutic_Equivalence_Evaluation_Code, Manufacturer_Abbreviated_Name, 
+                         Gpi4_Drug_Class_Code, Gpi4_Drug_Class_Description, Gpi6_Drug_Sub_Class_Code, Gpi6_Drug_Sub_Class_Description, Gpi8_Drug_Name_Code, Gpi8_Drug_Name_Description, Drug_Unit_Price, Drug_Price_Effective_Date, 
+                         Drug_Price_Expiration_Date, Pharmacy_Drug_Core_Category_Code_Description, Pharmacy_Drug_Core_Category_Id, Product_Abbreviation_Description, Drug_Price_Type_Code, Product_Name_Extension, Multi_Source_Code, 
+                         Substitution_Group_Number, Prime_Standard_Ld_Ind, Willow_Ld_Ind, Client_Code, Day_Supply_Value, Prime_Extended_Day_Supply_List, BenefitChoice, CTL_Chapter, CTL_SubChapter, CTL_NUM, Rating, HTRX_Ind
+FROM            DL_Specialty.SSOT_Drug_List_Table
+WHERE        (NDC IN ('60429005227', '71205084930', '50428108886', '71335046404', '38779028205', '00054001720', '44206043605', '13533080025', '71205046008', '68084057701'))
+ORDER BY NDC</CommandText>
+                    <Parameters />
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+            </MainSource>
+            <Mappings>
+              <Mapping SourceColumn="Gpi" DataSetColumn="Gpi" />
+              <Mapping SourceColumn="NDC" DataSetColumn="NDC" />
+              <Mapping SourceColumn="Gpi_Generic_Name" DataSetColumn="Gpi_Generic_Name" />
+              <Mapping SourceColumn="Product_Name" DataSetColumn="Product_Name" />
+              <Mapping SourceColumn="Dosage_Form_Code" DataSetColumn="Dosage_Form_Code" />
+              <Mapping SourceColumn="Strength_Unit_Of_Measure_Code" DataSetColumn="Strength_Unit_Of_Measure_Code" />
+              <Mapping SourceColumn="Metric_Strength_Number" DataSetColumn="Metric_Strength_Number" />
+              <Mapping SourceColumn="Route_of_Administration_Code" DataSetColumn="Route_of_Administration_Code" />
+              <Mapping SourceColumn="Product_Inactive_Date" DataSetColumn="Product_Inactive_Date" />
+              <Mapping SourceColumn="Package_Size_Number" DataSetColumn="Package_Size_Number" />
+              <Mapping SourceColumn="Package_Size_Unit_Of_Measure_Code" DataSetColumn="Package_Size_Unit_Of_Measure_Code" />
+              <Mapping SourceColumn="Package_Description" DataSetColumn="Package_Description" />
+              <Mapping SourceColumn="Package_Quantity" DataSetColumn="Package_Quantity" />
+              <Mapping SourceColumn="Total_Package_Quantity" DataSetColumn="Total_Package_Quantity" />
+              <Mapping SourceColumn="Rx_Otc_Indicator_Code" DataSetColumn="Rx_Otc_Indicator_Code" />
+              <Mapping SourceColumn="Therapeutic_Equivalence_Evaluation_Code" DataSetColumn="Therapeutic_Equivalence_Evaluation_Code" />
+              <Mapping SourceColumn="Manufacturer_Abbreviated_Name" DataSetColumn="Manufacturer_Abbreviated_Name" />
+              <Mapping SourceColumn="Gpi4_Drug_Class_Code" DataSetColumn="Gpi4_Drug_Class_Code" />
+              <Mapping SourceColumn="Gpi4_Drug_Class_Description" DataSetColumn="Gpi4_Drug_Class_Description" />
+              <Mapping SourceColumn="Gpi6_Drug_Sub_Class_Code" DataSetColumn="Gpi6_Drug_Sub_Class_Code" />
+              <Mapping SourceColumn="Gpi6_Drug_Sub_Class_Description" DataSetColumn="Gpi6_Drug_Sub_Class_Description" />
+              <Mapping SourceColumn="Gpi8_Drug_Name_Code" DataSetColumn="Gpi8_Drug_Name_Code" />
+              <Mapping SourceColumn="Gpi8_Drug_Name_Description" DataSetColumn="Gpi8_Drug_Name_Description" />
+              <Mapping SourceColumn="Drug_Unit_Price" DataSetColumn="Drug_Unit_Price" />
+              <Mapping SourceColumn="Drug_Price_Effective_Date" DataSetColumn="Drug_Price_Effective_Date" />
+              <Mapping SourceColumn="Drug_Price_Expiration_Date" DataSetColumn="Drug_Price_Expiration_Date" />
+              <Mapping SourceColumn="Pharmacy_Drug_Core_Category_Code_Description" DataSetColumn="Pharmacy_Drug_Core_Category_Code_Description" />
+              <Mapping SourceColumn="Pharmacy_Drug_Core_Category_Id" DataSetColumn="Pharmacy_Drug_Core_Category_Id" />
+              <Mapping SourceColumn="Product_Abbreviation_Description" DataSetColumn="Product_Abbreviation_Description" />
+              <Mapping SourceColumn="Drug_Price_Type_Code" DataSetColumn="Drug_Price_Type_Code" />
+              <Mapping SourceColumn="Product_Name_Extension" DataSetColumn="Product_Name_Extension" />
+              <Mapping SourceColumn="Multi_Source_Code" DataSetColumn="Multi_Source_Code" />
+              <Mapping SourceColumn="Substitution_Group_Number" DataSetColumn="Substitution_Group_Number" />
+              <Mapping SourceColumn="Prime_Standard_Ld_Ind" DataSetColumn="Prime_Standard_Ld_Ind" />
+              <Mapping SourceColumn="Willow_Ld_Ind" DataSetColumn="Willow_Ld_Ind" />
+              <Mapping SourceColumn="Client_Code" DataSetColumn="Client_Code" />
+              <Mapping SourceColumn="Day_Supply_Value" DataSetColumn="Day_Supply_Value" />
+              <Mapping SourceColumn="Prime_Extended_Day_Supply_List" DataSetColumn="Prime_Extended_Day_Supply_List" />
+              <Mapping SourceColumn="BenefitChoice" DataSetColumn="BenefitChoice" />
+              <Mapping SourceColumn="CTL_Chapter" DataSetColumn="CTL_Chapter" />
+              <Mapping SourceColumn="CTL_SubChapter" DataSetColumn="CTL_SubChapter" />
+              <Mapping SourceColumn="CTL_NUM" DataSetColumn="CTL_NUM" />
+              <Mapping SourceColumn="Rating" DataSetColumn="Rating" />
+              <Mapping SourceColumn="HTRX_Ind" DataSetColumn="HTRX_Ind" />
+            </Mappings>
+            <Sources />
+          </TableAdapter>
+          <TableAdapter BaseClass="System.ComponentModel.Component" DataAccessorModifier="AutoLayout, AnsiClass, Class, Public" DataAccessorName="Field_ListTableAdapter" GeneratorDataComponentClassName="Field_ListTableAdapter" Name="Field_List" UserDataComponentName="Field_ListTableAdapter">
+            <MainSource>
+              <DbSource ConnectionRef="ConnectionString (Settings)" DbObjectType="Unknown" FillMethodModifier="Public" FillMethodName="Fill" GenerateMethods="Both" GenerateShortCommands="false" GeneratorGetMethodName="GetData" GeneratorSourceName="Fill" GetMethodModifier="Public" GetMethodName="GetData" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="false" UserGetMethodName="GetData" UserSourceName="Fill">
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="true">
+                    <CommandText>SELECT        Column_Name
+FROM            DL_Specialty.INFORMATION_SCHEMA.COLUMNS
+WHERE        (table_name = 'SSOT_Drug_List_Table')</CommandText>
+                    <Parameters />
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+            </MainSource>
+            <Mappings>
+              <Mapping SourceColumn="Column_Name" DataSetColumn="Column_Name" />
+            </Mappings>
+            <Sources />
+          </TableAdapter>
+        </Tables>
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="DataSet1" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:Generator_UserDSName="DataSet1" msprop:EnableTableAdapterManager="True" msprop:Generator_DataSetName="DataSet1">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="SSOT_Drug_List_Table" msprop:Generator_RowEvHandlerName="SSOT_Drug_List_TableRowChangeEventHandler" msprop:Generator_RowDeletedName="SSOT_Drug_List_TableRowDeleted" msprop:Generator_RowDeletingName="SSOT_Drug_List_TableRowDeleting" msprop:Generator_RowEvArgName="SSOT_Drug_List_TableRowChangeEvent" msprop:Generator_TablePropName="SSOT_Drug_List_Table" msprop:Generator_RowChangedName="SSOT_Drug_List_TableRowChanged" msprop:Generator_UserTableName="SSOT_Drug_List_Table" msprop:Generator_RowChangingName="SSOT_Drug_List_TableRowChanging" msprop:Generator_RowClassName="SSOT_Drug_List_TableRow" msprop:Generator_TableClassName="SSOT_Drug_List_TableDataTable" msprop:Generator_TableVarName="tableSSOT_Drug_List_Table">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Gpi" msdata:ReadOnly="true" msprop:Generator_ColumnPropNameInTable="GpiColumn" msprop:Generator_ColumnPropNameInRow="Gpi" msprop:Generator_UserColumnName="Gpi" msprop:Generator_ColumnVarNameInTable="columnGpi" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="16384" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="NDC" msdata:ReadOnly="true" msprop:Generator_ColumnPropNameInTable="NDCColumn" msprop:Generator_ColumnPropNameInRow="NDC" msprop:Generator_UserColumnName="NDC" msprop:Generator_ColumnVarNameInTable="columnNDC" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="16384" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Gpi_Generic_Name" msdata:ReadOnly="true" msprop:Generator_ColumnPropNameInTable="Gpi_Generic_NameColumn" msprop:Generator_ColumnPropNameInRow="Gpi_Generic_Name" msprop:Generator_UserColumnName="Gpi_Generic_Name" msprop:Generator_ColumnVarNameInTable="columnGpi_Generic_Name" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="16384" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Product_Name" msdata:ReadOnly="true" msprop:Generator_ColumnPropNameInTable="Product_NameColumn" msprop:Generator_ColumnPropNameInRow="Product_Name" msprop:Generator_UserColumnName="Product_Name" msprop:Generator_ColumnVarNameInTable="columnProduct_Name" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="16384" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Dosage_Form_Code" msdata:ReadOnly="true" msprop:Generator_ColumnPropNameInTable="Dosage_Form_CodeColumn" msprop:Generator_ColumnPropNameInRow="Dosage_Form_Code" msprop:Generator_UserColumnName="Dosage_Form_Code" msprop:Generator_ColumnVarNameInTable="columnDosage_Form_Code" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="16384" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Strength_Unit_Of_Measure_Code" msdata:ReadOnly="true" msprop:Generator_ColumnPropNameInTable="Strength_Unit_Of_Measure_CodeColumn" msprop:Generator_ColumnPropNameInRow="Strength_Unit_Of_Measure_Code" msprop:Generator_UserColumnName="Strength_Unit_Of_Measure_Code" msprop:Generator_ColumnVarNameInTable="columnStrength_Unit_Of_Measure_Code" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="16384" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Metric_Strength_Number" msdata:ReadOnly="true" msprop:Generator_ColumnPropNameInTable="Metric_Strength_NumberColumn" msprop:Generator_ColumnPropNameInRow="Metric_Strength_Number" msprop:Generator_UserColumnName="Metric_Strength_Number" msprop:Generator_ColumnVarNameInTable="columnMetric_Strength_Number" type="xs:decimal" minOccurs="0" />
+              <xs:element name="Route_of_Administration_Code" msdata:ReadOnly="true" msprop:Generator_ColumnPropNameInTable="Route_of_Administration_CodeColumn" msprop:Generator_ColumnPropNameInRow="Route_of_Administration_Code" msprop:Generator_UserColumnName="Route_of_Administration_Code" msprop:Generator_ColumnVarNameInTable="columnRoute_of_Administration_Code" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="16384" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Product_Inactive_Date" msdata:ReadOnly="true" msprop:Generator_ColumnPropNameInTable="Product_Inactive_DateColumn" msprop:Generator_ColumnPropNameInRow="Product_Inactive_Date" msprop:Generator_UserColumnName="Product_Inactive_Date" msprop:Generator_ColumnVarNameInTable="columnProduct_Inactive_Date" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="Package_Size_Number" msdata:ReadOnly="true" msprop:Generator_ColumnPropNameInTable="Package_Size_NumberColumn" msprop:Generator_ColumnPropNameInRow="Package_Size_Number" msprop:Generator_UserColumnName="Package_Size_Number" msprop:Generator_ColumnVarNameInTable="columnPackage_Size_Number" type="xs:decimal" minOccurs="0" />
+              <xs:element name="Package_Size_Unit_Of_Measure_Code" msdata:ReadOnly="true" msprop:Generator_ColumnPropNameInTable="Package_Size_Unit_Of_Measure_CodeColumn" msprop:Generator_ColumnPropNameInRow="Package_Size_Unit_Of_Measure_Code" msprop:Generator_UserColumnName="Package_Size_Unit_Of_Measure_Code" msprop:Generator_ColumnVarNameInTable="columnPackage_Size_Unit_Of_Measure_Code" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="16384" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Package_Description" msdata:ReadOnly="true" msprop:Generator_ColumnPropNameInTable="Package_DescriptionColumn" msprop:Generator_ColumnPropNameInRow="Package_Description" msprop:Generator_UserColumnName="Package_Description" msprop:Generator_ColumnVarNameInTable="columnPackage_Description" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="16384" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Package_Quantity" msdata:ReadOnly="true" msprop:Generator_ColumnPropNameInTable="Package_QuantityColumn" msprop:Generator_ColumnPropNameInRow="Package_Quantity" msprop:Generator_UserColumnName="Package_Quantity" msprop:Generator_ColumnVarNameInTable="columnPackage_Quantity" type="xs:decimal" minOccurs="0" />
+              <xs:element name="Total_Package_Quantity" msdata:ReadOnly="true" msprop:Generator_ColumnPropNameInTable="Total_Package_QuantityColumn" msprop:Generator_ColumnPropNameInRow="Total_Package_Quantity" msprop:Generator_UserColumnName="Total_Package_Quantity" msprop:Generator_ColumnVarNameInTable="columnTotal_Package_Quantity" type="xs:decimal" minOccurs="0" />
+              <xs:element name="Rx_Otc_Indicator_Code" msdata:ReadOnly="true" msprop:Generator_ColumnPropNameInTable="Rx_Otc_Indicator_CodeColumn" msprop:Generator_ColumnPropNameInRow="Rx_Otc_Indicator_Code" msprop:Generator_UserColumnName="Rx_Otc_Indicator_Code" msprop:Generator_ColumnVarNameInTable="columnRx_Otc_Indicator_Code" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="16384" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Therapeutic_Equivalence_Evaluation_Code" msdata:ReadOnly="true" msprop:Generator_ColumnPropNameInTable="Therapeutic_Equivalence_Evaluation_CodeColumn" msprop:Generator_ColumnPropNameInRow="Therapeutic_Equivalence_Evaluation_Code" msprop:Generator_UserColumnName="Therapeutic_Equivalence_Evaluation_Code" msprop:Generator_ColumnVarNameInTable="columnTherapeutic_Equivalence_Evaluation_Code" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="16384" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Manufacturer_Abbreviated_Name" msdata:ReadOnly="true" msprop:Generator_ColumnPropNameInTable="Manufacturer_Abbreviated_NameColumn" msprop:Generator_ColumnPropNameInRow="Manufacturer_Abbreviated_Name" msprop:Generator_UserColumnName="Manufacturer_Abbreviated_Name" msprop:Generator_ColumnVarNameInTable="columnManufacturer_Abbreviated_Name" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="16384" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Gpi4_Drug_Class_Code" msdata:ReadOnly="true" msprop:Generator_ColumnPropNameInTable="Gpi4_Drug_Class_CodeColumn" msprop:Generator_ColumnPropNameInRow="Gpi4_Drug_Class_Code" msprop:Generator_UserColumnName="Gpi4_Drug_Class_Code" msprop:Generator_ColumnVarNameInTable="columnGpi4_Drug_Class_Code" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="16384" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Gpi4_Drug_Class_Description" msdata:ReadOnly="true" msprop:Generator_ColumnPropNameInTable="Gpi4_Drug_Class_DescriptionColumn" msprop:Generator_ColumnPropNameInRow="Gpi4_Drug_Class_Description" msprop:Generator_UserColumnName="Gpi4_Drug_Class_Description" msprop:Generator_ColumnVarNameInTable="columnGpi4_Drug_Class_Description" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="16384" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Gpi6_Drug_Sub_Class_Code" msdata:ReadOnly="true" msprop:Generator_ColumnPropNameInTable="Gpi6_Drug_Sub_Class_CodeColumn" msprop:Generator_ColumnPropNameInRow="Gpi6_Drug_Sub_Class_Code" msprop:Generator_UserColumnName="Gpi6_Drug_Sub_Class_Code" msprop:Generator_ColumnVarNameInTable="columnGpi6_Drug_Sub_Class_Code" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="16384" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Gpi6_Drug_Sub_Class_Description" msdata:ReadOnly="true" msprop:Generator_ColumnPropNameInTable="Gpi6_Drug_Sub_Class_DescriptionColumn" msprop:Generator_ColumnPropNameInRow="Gpi6_Drug_Sub_Class_Description" msprop:Generator_UserColumnName="Gpi6_Drug_Sub_Class_Description" msprop:Generator_ColumnVarNameInTable="columnGpi6_Drug_Sub_Class_Description" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="16384" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Gpi8_Drug_Name_Code" msdata:ReadOnly="true" msprop:Generator_ColumnPropNameInTable="Gpi8_Drug_Name_CodeColumn" msprop:Generator_ColumnPropNameInRow="Gpi8_Drug_Name_Code" msprop:Generator_UserColumnName="Gpi8_Drug_Name_Code" msprop:Generator_ColumnVarNameInTable="columnGpi8_Drug_Name_Code" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="16384" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Gpi8_Drug_Name_Description" msdata:ReadOnly="true" msprop:Generator_ColumnPropNameInTable="Gpi8_Drug_Name_DescriptionColumn" msprop:Generator_ColumnPropNameInRow="Gpi8_Drug_Name_Description" msprop:Generator_UserColumnName="Gpi8_Drug_Name_Description" msprop:Generator_ColumnVarNameInTable="columnGpi8_Drug_Name_Description" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="16384" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Drug_Unit_Price" msdata:ReadOnly="true" msprop:Generator_ColumnPropNameInTable="Drug_Unit_PriceColumn" msprop:Generator_ColumnPropNameInRow="Drug_Unit_Price" msprop:Generator_UserColumnName="Drug_Unit_Price" msprop:Generator_ColumnVarNameInTable="columnDrug_Unit_Price" type="xs:decimal" minOccurs="0" />
+              <xs:element name="Drug_Price_Effective_Date" msdata:ReadOnly="true" msprop:Generator_ColumnPropNameInTable="Drug_Price_Effective_DateColumn" msprop:Generator_ColumnPropNameInRow="Drug_Price_Effective_Date" msprop:Generator_UserColumnName="Drug_Price_Effective_Date" msprop:Generator_ColumnVarNameInTable="columnDrug_Price_Effective_Date" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="Drug_Price_Expiration_Date" msdata:ReadOnly="true" msprop:Generator_ColumnPropNameInTable="Drug_Price_Expiration_DateColumn" msprop:Generator_ColumnPropNameInRow="Drug_Price_Expiration_Date" msprop:Generator_UserColumnName="Drug_Price_Expiration_Date" msprop:Generator_ColumnVarNameInTable="columnDrug_Price_Expiration_Date" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="Pharmacy_Drug_Core_Category_Code_Description" msdata:ReadOnly="true" msprop:Generator_ColumnPropNameInTable="Pharmacy_Drug_Core_Category_Code_DescriptionColumn" msprop:Generator_ColumnPropNameInRow="Pharmacy_Drug_Core_Category_Code_Description" msprop:Generator_UserColumnName="Pharmacy_Drug_Core_Category_Code_Description" msprop:Generator_ColumnVarNameInTable="columnPharmacy_Drug_Core_Category_Code_Description" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="16384" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Pharmacy_Drug_Core_Category_Id" msdata:ReadOnly="true" msprop:Generator_ColumnPropNameInTable="Pharmacy_Drug_Core_Category_IdColumn" msprop:Generator_ColumnPropNameInRow="Pharmacy_Drug_Core_Category_Id" msprop:Generator_UserColumnName="Pharmacy_Drug_Core_Category_Id" msprop:Generator_ColumnVarNameInTable="columnPharmacy_Drug_Core_Category_Id" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="16384" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Product_Abbreviation_Description" msdata:ReadOnly="true" msprop:Generator_ColumnPropNameInTable="Product_Abbreviation_DescriptionColumn" msprop:Generator_ColumnPropNameInRow="Product_Abbreviation_Description" msprop:Generator_UserColumnName="Product_Abbreviation_Description" msprop:Generator_ColumnVarNameInTable="columnProduct_Abbreviation_Description" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="16384" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Drug_Price_Type_Code" msdata:ReadOnly="true" msprop:Generator_ColumnPropNameInTable="Drug_Price_Type_CodeColumn" msprop:Generator_ColumnPropNameInRow="Drug_Price_Type_Code" msprop:Generator_UserColumnName="Drug_Price_Type_Code" msprop:Generator_ColumnVarNameInTable="columnDrug_Price_Type_Code" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="16384" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Product_Name_Extension" msdata:ReadOnly="true" msprop:Generator_ColumnPropNameInTable="Product_Name_ExtensionColumn" msprop:Generator_ColumnPropNameInRow="Product_Name_Extension" msprop:Generator_UserColumnName="Product_Name_Extension" msprop:Generator_ColumnVarNameInTable="columnProduct_Name_Extension" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="16384" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Multi_Source_Code" msdata:ReadOnly="true" msprop:Generator_ColumnPropNameInTable="Multi_Source_CodeColumn" msprop:Generator_ColumnPropNameInRow="Multi_Source_Code" msprop:Generator_UserColumnName="Multi_Source_Code" msprop:Generator_ColumnVarNameInTable="columnMulti_Source_Code" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="16384" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Substitution_Group_Number" msdata:ReadOnly="true" msprop:Generator_ColumnPropNameInTable="Substitution_Group_NumberColumn" msprop:Generator_ColumnPropNameInRow="Substitution_Group_Number" msprop:Generator_UserColumnName="Substitution_Group_Number" msprop:Generator_ColumnVarNameInTable="columnSubstitution_Group_Number" type="xs:long" minOccurs="0" />
+              <xs:element name="Prime_Standard_Ld_Ind" msdata:ReadOnly="true" msprop:Generator_ColumnPropNameInTable="Prime_Standard_Ld_IndColumn" msprop:Generator_ColumnPropNameInRow="Prime_Standard_Ld_Ind" msprop:Generator_UserColumnName="Prime_Standard_Ld_Ind" msprop:Generator_ColumnVarNameInTable="columnPrime_Standard_Ld_Ind" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="16384" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Willow_Ld_Ind" msdata:ReadOnly="true" msprop:Generator_ColumnPropNameInTable="Willow_Ld_IndColumn" msprop:Generator_ColumnPropNameInRow="Willow_Ld_Ind" msprop:Generator_UserColumnName="Willow_Ld_Ind" msprop:Generator_ColumnVarNameInTable="columnWillow_Ld_Ind" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="16384" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Client_Code" msdata:ReadOnly="true" msprop:Generator_ColumnPropNameInTable="Client_CodeColumn" msprop:Generator_ColumnPropNameInRow="Client_Code" msprop:Generator_UserColumnName="Client_Code" msprop:Generator_ColumnVarNameInTable="columnClient_Code" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="16384" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Day_Supply_Value" msdata:ReadOnly="true" msprop:Generator_ColumnPropNameInTable="Day_Supply_ValueColumn" msprop:Generator_ColumnPropNameInRow="Day_Supply_Value" msprop:Generator_UserColumnName="Day_Supply_Value" msprop:Generator_ColumnVarNameInTable="columnDay_Supply_Value" type="xs:double" minOccurs="0" />
+              <xs:element name="Prime_Extended_Day_Supply_List" msdata:ReadOnly="true" msprop:Generator_ColumnPropNameInTable="Prime_Extended_Day_Supply_ListColumn" msprop:Generator_ColumnPropNameInRow="Prime_Extended_Day_Supply_List" msprop:Generator_UserColumnName="Prime_Extended_Day_Supply_List" msprop:Generator_ColumnVarNameInTable="columnPrime_Extended_Day_Supply_List" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="16384" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="BenefitChoice" msdata:ReadOnly="true" msprop:Generator_ColumnPropNameInTable="BenefitChoiceColumn" msprop:Generator_ColumnPropNameInRow="BenefitChoice" msprop:Generator_UserColumnName="BenefitChoice" msprop:Generator_ColumnVarNameInTable="columnBenefitChoice" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="16384" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="CTL_Chapter" msdata:ReadOnly="true" msprop:Generator_ColumnPropNameInTable="CTL_ChapterColumn" msprop:Generator_ColumnPropNameInRow="CTL_Chapter" msprop:Generator_UserColumnName="CTL_Chapter" msprop:Generator_ColumnVarNameInTable="columnCTL_Chapter" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="16384" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="CTL_SubChapter" msdata:ReadOnly="true" msprop:Generator_ColumnPropNameInTable="CTL_SubChapterColumn" msprop:Generator_ColumnPropNameInRow="CTL_SubChapter" msprop:Generator_UserColumnName="CTL_SubChapter" msprop:Generator_ColumnVarNameInTable="columnCTL_SubChapter" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="16384" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="CTL_NUM" msdata:ReadOnly="true" msprop:Generator_ColumnPropNameInTable="CTL_NUMColumn" msprop:Generator_ColumnPropNameInRow="CTL_NUM" msprop:Generator_UserColumnName="CTL_NUM" msprop:Generator_ColumnVarNameInTable="columnCTL_NUM" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="16384" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Rating" msdata:ReadOnly="true" msprop:Generator_ColumnPropNameInTable="RatingColumn" msprop:Generator_ColumnPropNameInRow="Rating" msprop:Generator_UserColumnName="Rating" msprop:Generator_ColumnVarNameInTable="columnRating" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="16384" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="HTRX_Ind" msdata:ReadOnly="true" msprop:Generator_ColumnPropNameInTable="HTRX_IndColumn" msprop:Generator_ColumnPropNameInRow="HTRX_Ind" msprop:Generator_UserColumnName="HTRX_Ind" msprop:Generator_ColumnVarNameInTable="columnHTRX_Ind" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="16384" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="Field_List" msprop:Generator_RowClassName="Field_ListRow" msprop:Generator_RowEvHandlerName="Field_ListRowChangeEventHandler" msprop:Generator_RowDeletedName="Field_ListRowDeleted" msprop:Generator_RowDeletingName="Field_ListRowDeleting" msprop:Generator_RowEvArgName="Field_ListRowChangeEvent" msprop:Generator_TablePropName="Field_List" msprop:Generator_RowChangedName="Field_ListRowChanged" msprop:Generator_UserTableName="Field_List" msprop:Generator_RowChangingName="Field_ListRowChanging" msprop:Generator_TableClassName="Field_ListDataTable" msprop:Generator_TableVarName="tableField_List">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Column_Name" msdata:ReadOnly="true" msprop:Generator_UserColumnName="Column_Name" msprop:Generator_ColumnPropNameInTable="Column_NameColumn" msprop:Generator_ColumnPropNameInRow="Column_Name" msprop:Generator_ColumnVarNameInTable="columnColumn_Name" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="16384" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>
